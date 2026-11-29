@@ -155,7 +155,7 @@ const UnlockAccess = () => {
               <br />
               <strong>+27 73 704 2669</strong>
               <br />
-              <strong>+27 73 463 8708</strong>
+              <strong>+27 68 726 9106</strong>
             </li>
             
           </ol>
