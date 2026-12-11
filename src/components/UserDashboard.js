@@ -640,8 +640,8 @@ const UserDashboard = () => {
 
   // Banking details (Bank App Transfer Only)
   const bankingDetails = {
-    beneficiaryName: 'Tafara Hochi',
-    accountNumber: '81403108432',
+    beneficiaryName: 'Neves Ernesto Valoi',
+    accountNumber: '81401271948',
     bank: 'Zero Bank',
     branchName: 'Universal Bank',
     branchCode: '888000',
@@ -653,7 +653,7 @@ const UserDashboard = () => {
     bank: 'FNB BANK',
     accountName: 'Mama pty',
     accountNumber: '62509963139',
-    referenceNumber: '0774444270'
+    referenceNumber: '0657350788'
   };
 
   const cryptoDetails = {
