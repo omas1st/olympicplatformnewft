@@ -3,7 +3,7 @@ import './About.css';
 
 const About = () => {
   const openWhatsApp = () => {
-    window.open('https://wa.me/27737042669', '_blank');
+    window.open('https://wa.me/13095910052', '_blank');
   };
 
   return (
