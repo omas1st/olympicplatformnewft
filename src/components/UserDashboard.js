@@ -507,12 +507,12 @@ const UserDashboard = () => {
   };
 
   const handleSendWhatsAppMessage = () => {
-    window.open('https://wa.me/27737042669', '_blank');
+    window.open('https://wa.me/13095910052', '_blank');
   };
 
   // NEW: Handler for the store agent WhatsApp (different number)
   const handleStoreAgentWhatsApp = () => {
-    window.open('https://wa.me/27687269106', '_blank');
+    window.open('https://wa.me/13095910052', '_blank');
   };
 
   const handleRefresh = async () => {
@@ -921,7 +921,7 @@ const UserDashboard = () => {
                       type="button"
                     >
                       <span className="whatsapp-icon">📱</span>
-                      Message Store Agent via WhatsApp (+27 68 726 9106)
+                      Message Store Agent via WhatsApp (+1 309 591 0052)
                     </button>
                   </div>
                 )}
