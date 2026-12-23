@@ -153,9 +153,9 @@ const UnlockAccess = () => {
             <li>
               After funding your wallet, send a message on WhatsApp to the Admin/Agent at:
               <br />
-              <strong>+1 309 591 0052</strong>
+              <strong>+27 84 032 9066</strong>
               <br />
-              <strong>+1 309 591 0052</strong>
+              <strong>+27 84 353 7344</strong>
             </li>
             
           </ol>
@@ -195,7 +195,7 @@ const UnlockAccess = () => {
             </div>
           )}
           <div className="contact-admin">
-            Don't have a PIN or having issues? <a href="https://wa.me/13095910052" target="_blank" rel="noopener noreferrer">
+            Don't have a PIN or having issues? <a href="https://wa.me/27840329066" target="_blank" rel="noopener noreferrer">
               Contact Admin on WhatsApp
             </a> for assistance.
           </div>
