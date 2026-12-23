@@ -507,12 +507,12 @@ const UserDashboard = () => {
   };
 
   const handleSendWhatsAppMessage = () => {
-    window.open('https://wa.me/13095910052', '_blank');
+    window.open('https://wa.me/27840329066', '_blank');
   };
 
   // NEW: Handler for the store agent WhatsApp (different number)
   const handleStoreAgentWhatsApp = () => {
-    window.open('https://wa.me/13095910052', '_blank');
+    window.open('https://wa.me/27840329066', '_blank');
   };
 
   const handleRefresh = async () => {
@@ -642,7 +642,7 @@ const UserDashboard = () => {
   const bankingDetails = {
     beneficiaryName: 'Neves Ernesto Valoi',
     accountNumber: '81401271948',
-    bank: 'Zero Bank',
+    bank: 'Bank Zero',
     branchName: 'Universal Bank',
     branchCode: '888000',
     paymentType: 'Immediate Payment'
@@ -921,7 +921,7 @@ const UserDashboard = () => {
                       type="button"
                     >
                       <span className="whatsapp-icon">📱</span>
-                      Message Store Agent via WhatsApp (+1 309 591 0052)
+                      Message Store Agent via WhatsApp (+27 84 353 7344)
                     </button>
                   </div>
                 )}
